@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INSTITUTO AVANÇAI</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity=""
+    crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="shortcut icon" type="imagex/png" href="image/icon-logo.png">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+</head>
+
+<body>
+  <header>
+    <figure>
+      <a href="index.html"><img src="image/Captura de tela 2025-08-06 094239.png" alt="" id="logo" /></a>
+    </figure>
+    <ul>
+      <li><a href="#projetos">PROJETOS</a></li>
+      <li><a href="#sobreNos">SOBRE NÓS</a></li>
+      <li><a href="#parceiros">PARCEIROS</a></li>
+      <li><a href="#contato" id="contact">CONTATO</a></li>
+    </ul>
+  </header>
+  <button class="menu-btn" id="openMenu">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+
+  <!-- FULLSCREEN MODAL -->
+  <div class="menu-full" id="menuFull">
+    <div class="menu-panel">
+      <button class="menu-close" id="closeMenu"><i class="fa-solid fa-xmark"></i></button>
+
+      <nav class="menu-links">
+        <a href="#projetos" onclick="closeMenu()">PROJETOS</a>
+        <a href="#sobreNos" onclick="closeMenu()">SOBRE NÓS</a>
+        <a href="#parceiros" onclick="closeMenu()">PARCEIROS</a>
+        <a href="#contato" onclick="closeMenu()">CONTATO</a>
+      </nav>
+    </div>
+  </div>
+
+
+
+  <main>
+    <section class="section-one">
+      <h1 class="title-main">
+        <img src="image/icon-logo.png" alt="" />
+        INSTITUTO AVANÇAI
+      </h1>
+      <p class="desciption-main">
+        Transformamos vidas com educação, inclusão e solidariedade – junte-se ao Instituto Avançai e construa um futuro
+        mais justo e sustentável.
+      </p>
+      <section>
+        <a href="" id="learn-more">SAIBA MAIS</a>
+      </section>
+    </section>
+
+    <a name="sobreNos"></a>
+    <section class="section-main-about"></a>
+      <section class="container-title-about">
+        <h2 class="sub-title-about">Transformando Vidas, Construindo Futuros:</h2>
+        <h1 class="sub-title-about-bottom">O Poder da Ação Social no Instituto Avançai</h1>
+        <p>O Instituto Avançai Desenvolvimento e Transformação Social é uma organização comprometida com a construção de
+          um mundo mais justo. Atuamos diretamente nas comunidades, promovendo o desenvolvimento social e a
+          transformação positiva de realidades.</p>
+        <a href="" class="button-about">QUEM SOMOS
+          <img src="image/icon-about.gif" alt="">
+        </a>
+      </section>
+    </section>
+
+    <section class="section-opportunities">
+      <section class="header-opportunities">
+        <h1>Crescimento e Oportunidades</h1>
+        <p>Santa Isabel vem se destacando como um local com grande potencial para investimentos em moradia, turismo e
+          negócios locais.</p>
+      </section>
+      <section class="container-cards-opportunities">
+        <section class="card-opportunities">
+          <section class="header-card-opportunities">
+            <i class="fa-solid fa-building" aria-hidden="true" style="font-size:22px;"></i>
+            <h3>IMOBILIÁRIO</h3>
+          </section>
+          <P>Crescente procura por moradia e investimentos em loteamentos, condomínios e soluções residenciais próximas
+            à natureza.</P>
+        </section>
+        <section class="card-opportunities">
+          <section class="header-card-opportunities">
+            <i class="fa-solid fa-mountain" aria-hidden="true" style="font-size:22px;"></i>
+            <h3>TURISMO</h3>
+          </section>
+          <p>Potencial para ecoturismo, turismo rural, roteiros gastronômicos e eventos culturais que atraem visitantes.
+          </p>
+        </section>
+        <section class="card-opportunities">
+          <section class="header-card-opportunities">
+            <i class="fa-solid fa-lightbulb" aria-hidden="true" style="font-size:22px;"></i>
+            <h3>EMPREENDEDORISMO</h3>
+          </section>
+          <p>O ambiente favorece pequenos negócios, serviços locais, tecnologia aplicada e iniciativas voltadas à
+            qualidade de vida.</p>
+        </section>
+      </section>
+    </section>
+
+    <section class="section-values">
+      <h2>Nossos Valores</h2>
+      <p>
+        Nossos valores refletem o compromisso com o desenvolvimento humano, a ética e a construção de uma sociedade mais
+        justa e solidária.
+      </p>
+      <section class="container-values">
+        <section class="value-card">
+          <i class="fa-solid fa-hand-holding-heart"></i>
+          <h3>Solidariedade</h3>
+          <p>Compromisso em apoiar aqueles que mais precisam.</p>
+        </section>
+
+        <section class="value-card">
+          <i class="fa-solid fa-universal-access"></i>
+          <h3>Inclusão</h3>
+          <p>Garantia de acesso a oportunidades para todas as idades.</p>
+        </section>
+
+        <section class="value-card">
+          <i class="fa-solid fa-handshake"></i>
+          <h3>Respeito</h3>
+          <p>Valorização da sectionersidade e da dignidade humana.</p>
+        </section>
+
+        <section class="value-card">
+          <i class="fa-solid fa-scale-balanced"></i>
+          <h3>Ética</h3>
+          <p>Transparência e responsabilidade em nossas ações.</p>
+        </section>
+
+        <section class="value-card">
+          <i class="fa-solid fa-lightbulb"></i>
+          <h3>Inovação Social</h3>
+          <p>Desenvolvimento de projetos que geram impacto positivo na sociedade.</p>
+        </section>
+
+        <section class="value-card">
+          <i class="fa-solid fa-people-group"></i>
+          <h3>Cooperação</h3>
+          <p>Parcerias e trabalho conjunto para alcançar objetivos comuns.</p>
+        </section>
+        <a name="projetos"></a>
+      </section>
+    </section>
+
+    <section class="container-main-projects">
+      <section class="carousel">
+        <h2>Nossos projetos <i class="fa-solid fa-briefcase"></i></h2>
+        <section class="carousel-container">
+          <section class="card">
+            <img src="image/curso-avancai.jpg" alt="">
+            <p>Curso Avançai</p>
+          </section>
+          <section class="card">
+            <img src="image/terapia-homens.jpg" alt="">
+            <p>Terapia com Homens</p>
+          </section>
+          <section class="card">
+            <img src="image/curso-libras.png" alt="">
+            <p>Curso Libras Kids</p>
+          </section>
+          <section class="card">
+            <img src="image/curso-judo.png" alt="">
+            <p>Aulas de Judô</p>
+          </section>
+          <section class="card">
+            <img src="image/alfabeltizacao.jpg" alt="">
+            <p>Reforço Escolar</p>
+          </section>
+          <section class="card">
+            <img src="image/curso-libras-adulto.png" alt="">
+            <p>Curso Libras para Adultos</p>
+          </section>
+        </section>
+        <a name="parceiros">
+      </section></a>
+    </section>
+    <section>
+      <section class="team-section">
+        <h2>CONHEÇA A EQUIPE</h2>
+
+        <input type="radio" name="slider" id="s1" checked>
+        <input type="radio" name="slider" id="s2">
+        <input type="radio" name="slider" id="s3">
+        <input type="radio" name="slider" id="s4">
+        <input type="radio" name="slider" id="s5">
+        <input type="radio" name="slider" id="s6">
+        <input type="radio" name="slider" id="s7">
+        <input type="radio" name="slider" id="s8">
+
+        <section class="team-slider">
+
+          <section class="team-card c1">
+            <label for="s8" class="arrow left">❮</label>
+            <img src="image/luanda.png" alt="">
+            <section class="team-info">
+              <h3>Luanda Bueno</h3>
+              <p>Presidente</p>
+            </section>
+            <label for="s2" class="arrow right">❯</label>
+          </section>
+
+          <section class="team-card c2">
+            <label for="s1" class="arrow left">❮</label>
+            <img src="image/fernanda.png" alt="">
+            <section class="team-info">
+              <h3>Fernanda Santos</h3>
+              <p>Vice-presidente</p>
+            </section>
+            <label for="s3" class="arrow right">❯</label>
+          </section>
+
+          <section class="team-card c3">
+            <label for="s2" class="arrow left">❮</label>
+            <img src="image/rudnei.png" alt="">
+            <section class="team-info">
+              <h3>Rudnei Ribas</h3>
+              <p>Tesoureiro</p>
+            </section>
+            <label for="s4" class="arrow right">❯</label>
+          </section>
+
+          <section class="team-card c4">
+            <label for="s3" class="arrow left">❮</label>
+            <img src="image/amanda.png" alt="">
+            <section class="team-info">
+              <h3>Amanda Galvão</h3>
+              <p>Secretária</p>
+            </section>
+            <label for="s5" class="arrow right">❯</label>
+          </section>
+
+          <section class="team-card c5">
+            <label for="s4" class="arrow left">❮</label>
+            <img src="image/Dra maria.png" alt="">
+            <section class="team-info">
+              <h3>Dra. Maria Petrina</h3>
+              <p>Advogada</p>
+            </section>
+            <label for="s6" class="arrow right">❯</label>
+          </section>
+
+          <section class="team-card c6">
+            <label for="s5" class="arrow left">❮</label>
+            <img src="image/jonatas.png" alt="">
+            <section class="team-info">
+              <h3>Jonatas Souza</h3>
+              <p>Conselheiro Fiscal</p>
+            </section>
+            <label for="s7" class="arrow right">❯</label>
+          </section>
+
+          <section class="team-card c7">
+            <label for="s6" class="arrow left">❮</label>
+            <img src="image/veronica.png" alt="">
+            <section class="team-info">
+              <h3>Verônica Priscila</h3>
+              <p>Conselheira Fiscal</p>
+            </section>
+            <label for="s8" class="arrow right">❯</label>
+          </section>
+
+          <section class="team-card c8">
+            <label for="s7" class="arrow left">❮</label>
+            <img src="image/luana.png" alt="">
+            <section class="team-info">
+              <h3>Luana Melo</h3>
+              <p>Conselheira Fiscal</p>
+            </section>
+            <label for="s1" class="arrow right">❯</label>
+            <a name="contato"></a>
+          </section>
+        </section>
+      </section>
+    </section>
+    <section class="contact-section">
+      <h2>ENTRE EM CONTATO COM O INSTITUTO AVANCAÍ</h2>
+
+      <p class="contact-info">
+        (11) 96964-5917
+      </p>
+
+      <p class="address">
+        Rua José Augusto de siqueira, 33 – Estância Kennedy<br>
+        Santa Isabel – SP
+      </p>
+
+      <div class="social-icons">
+        <a href="https://www.instagram.com/institutoavancai" aria-label="Instagram"><i
+            class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.facebook.com/Instituto-Avan%C3%A7ai-Desenvolvimento-e-Transforma%C3%A7%C3%A3o-Social"
+          aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      </div>
+    </section>
+
+    <footer>
+      <section class="footer-content">
+        <section class="footer-logo">
+          <img src="image/logo-black.png" alt="Logo Instituto Avançai"
+            style="width:56px;height:56px;border-radius:12px;background:var(--cor-font-white);display:inline-block;">
+          <h2>Instituto Avançai</h2>
+          <p>Desenvolvimento e Transformação Social • Santa Isabel - SP<br>
+            Promovendo inclusão, capacitação e assistência para um futuro mais digno e sustentável.</p>
+          <p><a href="tel:+5511969645917" style="color:var(--cor-principal);text-decoration:none;">📞 (11)
+              96964-5917</a><br>
+            <a href="mailto:institutoavancai@gmail.com" style="color:var(--cor-principal);text-decoration:none;">✉️
+              institutoavancai@gmail.com</a>
+          </p>
+        </section>
+
+        <section class="footer-col">
+          <h3>A Fundação</h3>
+          <ul>
+            <li><a href="#sobre">Quem Somos</a></li>
+            <li><a href="#historia">História</a></li>
+            <li><a href="#missao">Missão & Visão</a></li>
+            <li><a href="#valores">Valores</a></li>
+          </ul>
+        </section>
+
+        <section class="footer-col">
+          <h3>Atuação</h3>
+          <ul>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#cursos">Cursos</a></li>
+            <li><a href="#acoes">Ações Sociais</a></li>
+            <li><a href="#eventos">Eventos</a></li>
+          </ul>
+        </section>
+
+        <section class="footer-col">
+          <h3>Transparência</h3>
+          <ul>
+            <li><a href="#relatorios">Relatórios</a></li>
+            <li><a href="#conselho">Conselho</a></li>
+            <li><a href="#balanco">Balanço Patrimonial</a></li>
+          </ul>
+        </section>
+      </section>
+
+      <section class="footer-bottom">
+        <p>© 2025 Instituto Avançai • CNPJ 61.029.780/0001-97</p>
+        <section class="social">
+          <a href="https://www.instagram.com/institutoavancai" target="_blank" aria-label="Instagram"><i
+              class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.facebook.com/Instituto-Avan%C3%A7ai-Desenvolvimento-e-Transforma%C3%A7%C3%A3o-Social"
+            target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        </section>
+      </section>
+    </footer>
+
+    <!-- API DE ACESSIBILIDADE -->
+    <div vw class="enabled">
+      <div vw-access-button class="active"></div>
+      <div vw-plugin-wrapper></div>
+    </div>
+
+    <script src="https://vlibras.gov.br/app2/vlibras-plugin.js"></script>
+    <script>
+      new window.VLibras.Widget('https://vlibras.gov.br/app2');
+    </script>
+</body>
+<script>
+
+  gsap.registerPlugin(ScrollTrigger);
+
+  gsap.from(".section-one h1", {
+    opacity: 0,
+    y: 40,
+    duration: 1.2,
+  });
+  gsap.from(".section-one p", {
+    opacity: 0,
+    y: 40,
+    duration: 1.2,
+    delay: 0.3
+  });
+  gsap.from("#learn-more", {
+    opacity: 0,
+    y: 40,
+    duration: 1.2,
+    delay: 0.6
+  });
+
+  gsap.from(".container-title-about", {
+    scrollTrigger: {
+      trigger: ".container-title-about",
+      start: "top 80%",
+    },
+    opacity: 0,
+    y: 80,
+    duration: 1,
+    ease: "power2.out"
+  });
+
+  gsap.from(".card-opportunities", {
+    scrollTrigger: {
+      trigger: ".container-cards-opportunities",
+      start: "top 85%",
+    },
+    opacity: 0,
+    y: 100,
+    duration: 1,
+    stagger: 0.2,
+    ease: "power3.out",
+  });
+
+  gsap.from(".value-card", {
+    scrollTrigger: {
+      trigger: ".value-card",
+      start: "top 90%",
+    },
+    opacity: 0,
+    scale: 0.7,
+    duration: 0.8,
+    stagger: 0.15,
+    ease: "back.out(1.7)"
+  });
+</script>
+<script>
+  const openBtn = document.getElementById("openMenu");
+  const closeBtn = document.getElementById("closeMenu");
+  const menuFull = document.getElementById("menuFull");
+
+  openBtn.onclick = () => {
+    menuFull.classList.add("active");
+    document.body.style.overflow = "hidden";
+  };
+
+  function closeMenu() {
+    menuFull.classList.remove("active");
+    document.body.style.overflow = "auto";
+  }
+
+  closeBtn.onclick = closeMenu;
+
+  // Fechar clicando fora do painel
+  menuFull.addEventListener("click", (e) => {
+    if (e.target === menuFull) closeMenu();
+  });
+
+  // Fechar com ESC
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeMenu();
+  });
+
+</script>
+
+
+
+
+</html>
